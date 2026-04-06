@@ -1,0 +1,32 @@
+redis==5.0.1
+boto3==1.34.0
+
+# Web framework
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# Core dependencies
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+numpy>=1.24.0
+
+# DeepLab (currently working)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# YOLO - Best for person detection
+ultralytics>=8.0.0
+
+# rembg - State-of-the-art background removal
+rembg[gpu]>=2.0.0
+onnxruntime-gpu>=1.15.0  # For GPU acceleration, use onnxruntime for CPU
+openai-whisper
+# MediaPipe - Lightweight alternative
+mediapipe>=0.10.0
+transformers
+# Optional: Better image processing
+scipy>=1.10.0
+Pillow>=10.0.0
+
+# Optional: GPU acceleration (if you have CUDA)
+# torch torchvision --index-url https://download.pytorch.org/whl/cu118
