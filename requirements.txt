@@ -27,6 +27,7 @@ transformers
 # Optional: Better image processing
 scipy>=1.10.0
 Pillow>=10.0.0
+qdrant-client
 
 # Optional: GPU acceleration (if you have CUDA)
 # torch torchvision --index-url https://download.pytorch.org/whl/cu118
